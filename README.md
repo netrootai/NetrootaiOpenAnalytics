@@ -22,6 +22,7 @@ tar -xzf netrootai_1.0.0_local_linux_amd64.tar.gz
 cd netrootai-1.0.0
 sudo ./install.sh
 ```
+curl -fsSL https://netrootai.app/install/apt/install.sh | sudo bash
 
 The installer creates the service account and required directories, installs
 Netroot AI under `/opt/netrootai`, and starts the `netrootai` systemd service.
